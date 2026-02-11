@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  
+  <title>Frontend Mentor | Intro section with dropdown navigation</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body class="w-full h-full">
+  <header class="w-full">
+    <nav class="container mx-auto w-11/12">
+        <div class="flex justify-between pt-5">
+             <div class="flex">
+               <img src="./images/logo.svg" alt="" class=" py-5" >
+
+          <ul class="hidden md:block lg:flex lg:gap-5 lg:pl-5 md:flex md:gap-5 md:pt-4 md:pl-5 text-[hsl(0,0%,41%)] text-sm">
+            <li class="hover:font-semibold hover:text-black"><a href="#">Features</a></li>
+            <li  class="hover:font-semibold hover:text-black"><a href="#">Company</a></li>
+            <li  class="hover:font-semibold hover:text-black"><a href="#">Careers</a></li>
+            <li  class="hover:font-semibold hover:text-black"><a href="#">About</a></li>
+          </ul>
+             </div>
+       
+        
+         <div class="flex">
+          <img src="./images/icon-menu.svg" alt="" class="block md:hidden py-5">
+          <ul class="hidden md:block lg:flex  lg:pt-4 gap-8 md:flex md:pl-[18rem] md:pt-4 text-[hsl(0,0%,41%)] text-sm">
+            <li  class="hover:font-semibold hover:text-black"><a href="#">Login</a></li>
+            <li> <button class="px-5 bg-black py-3 lg:py-3 md:py-2 md:px-4 rounded-xl text-xs font-bold text-[hsl(0,0%,98%)] hover:bg-white hover:text-black hover:border"><a href="#">Register</a></button></li>
+          </ul>
+         </div>
+        </div>
+    </nav>
+  </header>
+
+  <main class="font-[Epilogue] md:flex md:flex-row-reverse justify-center items-center  md:pt-8 md:pb-15 lg:flex lg:flex-row-reverse  lg:pt-15  lg:pb-15 gap-20 md:px-13">
+    <div>
+      <img src="./images/image-hero-mobile.png" alt="" class="block md:hidden">
+              
+      <div class="">
+              <img src="./images/image-hero-desktop.png" alt="" class="hidden md:block w-[400px] ">
+      </div>
+    </div>
+
+        <div>
+           <div class="flex flex-col justify-center items-center gap-5">
+      <h1 class="text-3xl pt-8 font-bold text-black opacity-90 lg:text-6xl lg:leading-15 md:text-[30px] md:w-[400px] lg:self-start md:self-start"> Make remote work</h1>
+      <p class="text-center text-[14px] px-3 text-[hsl(0,0%,41%)] font-semibold  lg:pt-3 lg:text-[11px] lg:self-start md:text-[9px] md:text-start lg:w-[300px]">  Get your team in sync, no matter your location. Streamline processes, 
+           create team rituals, and watch productivity soar.</p>
+        
+            <div class="lg:self-start lg:pt-5 md:self-start">
+              <button class="px-5 bg-black py-3 lg:py-3 md:py-2 md:px-4 rounded-xl text-xs font-bold text-[hsl(0,0%,98%)] hover:bg-white hover:text-black hover:border">Learn more</button>
+            </div>
+
+               <div class="grid grid-cols-4 self-start pt-10 ml-5 md:ml-0 pb-8 md:px-0 md:pt-20">
+     <div>
+      <img src="./images/client-databiz.svg" alt="" class="">
+    </div>
+    <div>
+      <img src="./images/client-audiophile.svg" alt="" class="ml-5">
+    </div>
+    <div>
+      <img src="./images/client-meet.svg" alt="" class="">
+    </div>
+    <div>
+      <img src="./images/client-maker.svg" alt="" class="">
+    </div>
+   </div>
+          
+    </div>
+
+
+        </div>
+  </main>
+
+ 
+</body>
+</html>
+
+
+<!--  
+
+ 
+
+  Get your team in sync, no matter your location. Streamline processes, 
+  create team rituals, and watch productivity soar.
+
+  Learn more
+  
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Your Name Here</a>.
+  </div> -->
+
+
+  <!-- 
+.epilogue-<uniquifier> {
+  font-family: "Epilogue", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+} -->
